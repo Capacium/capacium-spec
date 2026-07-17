@@ -11,3 +11,7 @@ __pycache__/
 .env.*
 .DS_Store
 site/
+
+# SkillWeave runtime stays local; the organization planning helper is tracked.
+.skillweave/*
+!.skillweave/agents.md
